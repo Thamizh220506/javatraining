@@ -1,25 +1,21 @@
-import java.util.Scanner;
+import java.util.*;
 
-public class pattern9
-{
-    public static void main(String[] args)
-    {
+class Main {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        int n = sc.nextInt();
 
-        for(int i = 0; i < n; i++)
-        {
-            for(int s = 0; s < n - i; s++)
-                System.out.print(" ");
+        int r = sc.nextInt();
+        int c = sc.nextInt();
 
-            int num = 1;
+        int a[][] = new int[r][c];
 
-            for(int j = 0; j <= i; j++)
-            {
-                System.out.print(num + " ");
-                num = num * (i - j) / (j + 1);
-            }
+        for(int i=0;i<r;i++)
+            for(int j=0;j<c;j++)
+                a[i][j]=sc.nextInt();
 
+        for(int i=0;i<c;i++) {
+            for(int j=0;j<r;j++)
+                System.out.print(a[j][i]+" ");
             System.out.println();
         }
     }

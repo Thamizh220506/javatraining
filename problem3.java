@@ -1,26 +1,17 @@
-import java.util.Scanner;
+import java.util.*;
 
-public class problem3
-{
-    public static void main(String[] args)
-    {
-        Scanner sc = new Scanner(System.in);
+class Main {
+    public static void main(String[] args) {
 
-        int n = sc.nextInt();
+        int a[][]={{1,2,3},{4,5,6}};
 
-        for(int i = 1; i <= n; i++)
-        {
-            for(int s = 1; s <= n - i; s++)
-            {
-                System.out.print("  ");
-            }
+        for(int j=0;j<a[0].length;j++) {
+            int sum=0;
 
-            for(int j = 1; j <= i; j++)
-            {
-                System.out.print((int)Math.pow(i, j) + " ");
-            }
+            for(int i=0;i<a.length;i++)
+                sum+=a[i][j];
 
-            System.out.println();
+            System.out.println(sum);
         }
     }
 }
